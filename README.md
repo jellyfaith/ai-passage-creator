@@ -199,7 +199,7 @@ npm run dev
 ```bash
 # 1. 复制环境变量配置文件
 cp .env.example .env
-
+cp .\frontend\src\config\env.example.ts .\frontend\src\config\env.ts
 # 2. 编辑 .env 文件，填写必需的 API Key
 # 必须配置：DASHSCOPE_API_KEY 和 PEXELS_API_KEY
 vim .env
